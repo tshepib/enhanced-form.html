@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Enhanced Form</title>
+        <style>
+            body {
+              font-family: Arial,   sans-serif;
+              margin: 0;
+              padding: 0;
+              max-width: 1.6;
+            }
+            header, nav, main, footer {
+                padding: 20px;
+                margin: auto;
+                max-width: 1000px;
+            }
+            nav ul {
+                list-style: none;
+                padding: 0;
+                display: flex;
+                gap: 15px;
+            }
+            nav ul li a {
+                text-decoration: none;
+                color: #333
+            }
+            table, th, td {
+                border: 1px solid #ccc;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: 20px
+            }
+            table, th, td {
+                border: 1px solid #ccc
+            }
+            th, td {
+                padding: 10px;
+                text-align: left;
+            }
+            form {
+                margin-top: 30px;
+            }
+            form div {
+                margin-bottom: 15px;
+            }
+            label{
+                display: block;
+                margin-bottom: 5px;
+                font-weight: bold;
+            }
+            input, select, textarea, button{
+                width: 100%;
+                padding: 8px;
+                box-sizing: border-box;
+            }
+            footer {
+                text-align: center;
+                background: #f4f4f4;
+                padding: 10px;
+                margin-top: 20px;
+            }
+        </style>
+        </head>
+    <body>
+        <header>
+            <h1>Welcome to MY website</h1>
+            <p>This page is about enchancement in reading</p>
+        </header> 
+
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section id="about">
+                <h2>About Us</h2>
+                <p>We provide good reading skills to begginer and intermediat.</p>
+                <img src="https://via.placeholder.com/800x200" alt="Sample banner image">
+            </section>
+
+            <section id="services">
+                <h2>Our Services</h2>h
+                <ul>
+                    <li>English Reading</li>
+                    <li>Math tutoring</li>
+                    <li>Spelling</li>
+                </ul>
+
+                <h3>Pricing Table</h3>
+                <table>
+                    <thread>
+                        <tr>
+                            <th>Service</th>
+                            <th>Price</th>
+                            <th>Duration</th>
+                        </tr>
+                    </thread>
+                    <tbody>
+                        <tr> 
+                            <td>English Reading</td>
+                            <td>$500</td>
+                            <td>4 Weeks</td>
+                        </tr>
+                        <tr>
+                            <td>Math tutoring</td>
+                            <td>$250</td>
+                            <td>2 weeks</td>
+                        </tr>
+                        <tr>
+                           <td>Spelling</td>
+                           <td>$300</td>
+                           <td>3 Weeks</td> 
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="contrast">
+                <h2>Contact Us</h2>
+                <form action="submit_form.php" method="Post" autocomplete="on">
+                    <div>
+                        <lable for="name">Full name</lable>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                    </div>
+                    <div>
+                        <lable for="email">Email</lable>
+                        <input type="email" id="email" name="email" placeholder="Enter yuor email" requird>
+                    </div>
+                    <div>
+                        <lable for="password">Password</lable>
+                        <input ttpe="password" id="password" name="password" placeholder="Enter a secure password" requried minlenghth="6"> 
+                    </div>
+                    <div>
+                        <label for="dob">Date of Birth</label>
+                        <input type="date" id="dob" name="dob" requird>
+                    </div>
+                    <div>
+                        <lable for="gender">Gender</lable>
+                        <select id="gender" name="gender" required>
+                            <option value="">Select your gender</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="other">Other</option>
+                        </select>                   
+                    </div>
+                    <div>
+                        <label for="bio">SHortbio</label>
+                        <textarea id="bio" name="bio" placeholder="Tell us about yourself"></textarea>
+                    </div>
+                    <div>
+                        <label>Newsletter Subscription</label>
+                        <input type="checkbox" id="subcribe" name="subscribe" value="yes"> Subscribe me to newsletter
+                    </div>
+                    <div>
+                        <lable for="referral">Referral Code</lable>
+                        <input type="text" id="referral" name="referral" value="AUTO-2025" readonly>
+                    </div>
+                    <div>
+                        <button type="submit">Submit</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+        <p>Tshepang entry forms</p>
+    </body>
+</html>
